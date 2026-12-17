@@ -1,0 +1,81 @@
+<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 1280 400" width="1280" height="400" role="img" aria-label="linux-edu-toolbox: Tux mit Doktorhut am Laptop, daneben ein Werkzeugkasten, aus dem Programme aufsteigen, und ein QR-Code zum Repository">
+  <!-- Farben: Blau #145189 #1272AC, Hellblau #BBDFF7, Gelb #FAE561, Beere #944261, Grau #EBF1F2, Schwarz #2B2B2B -->
+  <defs>
+    <linearGradient id="blau" x1="0" y1="0" x2="1" y2="1"><stop offset="0" stop-color="#0f3f6c"/><stop offset="1" stop-color="#145189"/></linearGradient>
+    <pattern id="raster" width="32" height="32" patternUnits="userSpaceOnUse"><circle cx="16" cy="16" r="1.3" fill="#BBDFF7" opacity=".2"/></pattern>
+    <clipPath id="ecken"><rect width="1280" height="400"/></clipPath>
+  </defs>
+  <g clip-path="url(#ecken)">
+    <rect width="1280" height="395" fill="url(#blau)"/>
+    <rect width="1280" height="395" fill="url(#raster)"/>
+    <path d="M752 0H1280V395H692.75z" fill="#1272AC"/>
+    <path d="M772 0H1280V395H712.75z" fill="#dceefa"/>
+    <rect y="390" width="1280" height="10" fill="#FAE561"/>
+
+    <!-- Titel -->
+    <text x="64" y="140" font-family="Ubuntu" font-weight="700" font-size="74" letter-spacing="-1.5" fill="#fff">linux<tspan fill="#BBDFF7">-</tspan><tspan fill="#FAE561">edu</tspan><tspan fill="#BBDFF7">-</tspan>toolbox</text>
+    <text x="67" y="196" font-family="Ubuntu" font-size="25" fill="#BBDFF7">Linux in Ausbildung und Unterricht</text>
+    <!-- Befehlszeile -->
+    <rect x="66" y="310" width="372" height="54" rx="8" fill="#0a2c4d"/>
+    <text x="86" y="344" font-family="Ubuntu Mono, DejaVu Sans Mono" font-size="21" fill="#fff" xml:space="preserve"><tspan fill="#FAE561">$</tspan> bash alle_installieren.sh</text>
+    <rect x="405" y="325" width="11" height="24" fill="#BBDFF7"/>
+
+    <!-- Signatur -->
+    <text x="1240" y="376" text-anchor="end" font-family="Ubuntu" font-size="14" letter-spacing=".5" fill="#145189" opacity=".55">HerrZI</text>
+
+    <!-- QR-Code: https://github.com/HerrZI/linux-edu-toolbox -->
+    <rect x="492" y="176" width="188" height="188" fill="#fff"/>
+    <path transform="translate(510.3415 194.3415) scale(4.58537)" fill="#0a1f36" shape-rendering="crispEdges" d="M0 0h7v1h-7zM10 0h3v1h-3zM14 0h1v1h-1zM19 0h3v1h-3zM23 0h1v1h-1zM26 0h7v1h-7zM0 1h1v1h-1zM6 1h1v1h-1zM8 1h3v1h-3zM12 1h6v1h-6zM22 1h3v1h-3zM26 1h1v1h-1zM32 1h1v1h-1zM0 2h1v1h-1zM2 2h3v1h-3zM6 2h1v1h-1zM8 2h1v1h-1zM14 2h2v1h-2zM18 2h3v1h-3zM22 2h1v1h-1zM24 2h1v1h-1zM26 2h1v1h-1zM28 2h3v1h-3zM32 2h1v1h-1zM0 3h1v1h-1zM2 3h3v1h-3zM6 3h1v1h-1zM9 3h2v1h-2zM13 3h1v1h-1zM15 3h1v1h-1zM18 3h1v1h-1zM22 3h1v1h-1zM26 3h1v1h-1zM28 3h3v1h-3zM32 3h1v1h-1zM0 4h1v1h-1zM2 4h3v1h-3zM6 4h1v1h-1zM10 4h1v1h-1zM12 4h1v1h-1zM14 4h1v1h-1zM16 4h3v1h-3zM24 4h1v1h-1zM26 4h1v1h-1zM28 4h3v1h-3zM32 4h1v1h-1zM0 5h1v1h-1zM6 5h1v1h-1zM9 5h2v1h-2zM12 5h2v1h-2zM15 5h1v1h-1zM17 5h1v1h-1zM21 5h2v1h-2zM24 5h1v1h-1zM26 5h1v1h-1zM32 5h1v1h-1zM0 6h7v1h-7zM8 6h1v1h-1zM10 6h1v1h-1zM12 6h1v1h-1zM14 6h1v1h-1zM16 6h1v1h-1zM18 6h1v1h-1zM20 6h1v1h-1zM22 6h1v1h-1zM24 6h1v1h-1zM26 6h7v1h-7zM11 7h1v1h-1zM13 7h2v1h-2zM17 7h1v1h-1zM19 7h1v1h-1zM23 7h2v1h-2zM1 8h3v1h-3zM5 8h2v1h-2zM10 8h9v1h-9zM21 8h4v1h-4zM30 8h2v1h-2zM0 9h3v1h-3zM4 9h1v1h-1zM8 9h1v1h-1zM10 9h1v1h-1zM15 9h3v1h-3zM19 9h2v1h-2zM23 9h1v1h-1zM26 9h2v1h-2zM29 9h2v1h-2zM32 9h1v1h-1zM0 10h2v1h-2zM4 10h1v1h-1zM6 10h1v1h-1zM12 10h2v1h-2zM15 10h1v1h-1zM18 10h1v1h-1zM20 10h4v1h-4zM27 10h3v1h-3zM32 10h1v1h-1zM0 11h4v1h-4zM5 11h1v1h-1zM7 11h5v1h-5zM13 11h2v1h-2zM17 11h1v1h-1zM19 11h1v1h-1zM25 11h1v1h-1zM27 11h1v1h-1zM29 11h1v1h-1zM0 12h4v1h-4zM6 12h3v1h-3zM13 12h1v1h-1zM15 12h2v1h-2zM19 12h1v1h-1zM22 12h3v1h-3zM28 12h2v1h-2zM32 12h1v1h-1zM0 13h5v1h-5zM7 13h2v1h-2zM12 13h3v1h-3zM16 13h1v1h-1zM20 13h2v1h-2zM27 13h1v1h-1zM30 13h2v1h-2zM1 14h4v1h-4zM6 14h3v1h-3zM15 14h1v1h-1zM19 14h1v1h-1zM21 14h1v1h-1zM24 14h1v1h-1zM26 14h5v1h-5zM0 15h1v1h-1zM2 15h1v1h-1zM4 15h1v1h-1zM9 15h1v1h-1zM11 15h5v1h-5zM21 15h1v1h-1zM25 15h2v1h-2zM29 15h2v1h-2zM0 16h1v1h-1zM3 16h1v1h-1zM5 16h2v1h-2zM9 16h5v1h-5zM15 16h1v1h-1zM17 16h7v1h-7zM25 16h2v1h-2zM28 16h3v1h-3zM1 17h3v1h-3zM7 17h3v1h-3zM11 17h1v1h-1zM13 17h1v1h-1zM15 17h2v1h-2zM19 17h8v1h-8zM28 17h2v1h-2zM31 17h1v1h-1zM0 18h1v1h-1zM2 18h1v1h-1zM4 18h1v1h-1zM6 18h2v1h-2zM11 18h1v1h-1zM13 18h1v1h-1zM15 18h1v1h-1zM20 18h1v1h-1zM22 18h1v1h-1zM24 18h5v1h-5zM30 18h2v1h-2zM0 19h1v1h-1zM3 19h1v1h-1zM7 19h2v1h-2zM10 19h3v1h-3zM14 19h1v1h-1zM17 19h3v1h-3zM22 19h5v1h-5zM28 19h1v1h-1zM0 20h3v1h-3zM4 20h1v1h-1zM6 20h2v1h-2zM9 20h3v1h-3zM15 20h2v1h-2zM20 20h2v1h-2zM24 20h1v1h-1zM27 20h1v1h-1zM29 20h4v1h-4zM0 21h1v1h-1zM2 21h2v1h-2zM5 21h1v1h-1zM7 21h1v1h-1zM9 21h3v1h-3zM13 21h3v1h-3zM18 21h4v1h-4zM23 21h1v1h-1zM26 21h1v1h-1zM29 21h1v1h-1zM32 21h1v1h-1zM2 22h1v1h-1zM6 22h2v1h-2zM9 22h2v1h-2zM12 22h1v1h-1zM21 22h1v1h-1zM23 22h1v1h-1zM25 22h2v1h-2zM28 22h2v1h-2zM31 22h2v1h-2zM1 23h1v1h-1zM4 23h2v1h-2zM7 23h1v1h-1zM13 23h2v1h-2zM17 23h2v1h-2zM20 23h1v1h-1zM24 23h1v1h-1zM26 23h2v1h-2zM29 23h1v1h-1zM32 23h1v1h-1zM0 24h1v1h-1zM2 24h1v1h-1zM4 24h1v1h-1zM6 24h1v1h-1zM11 24h7v1h-7zM19 24h1v1h-1zM22 24h1v1h-1zM24 24h5v1h-5zM32 24h1v1h-1zM8 25h1v1h-1zM11 25h2v1h-2zM14 25h1v1h-1zM16 25h2v1h-2zM19 25h3v1h-3zM24 25h1v1h-1zM28 25h2v1h-2zM31 25h2v1h-2zM0 26h7v1h-7zM9 26h1v1h-1zM13 26h1v1h-1zM15 26h2v1h-2zM18 26h3v1h-3zM23 26h2v1h-2zM26 26h1v1h-1zM28 26h1v1h-1zM0 27h1v1h-1zM6 27h1v1h-1zM8 27h1v1h-1zM12 27h4v1h-4zM17 27h1v1h-1zM20 27h2v1h-2zM23 27h2v1h-2zM28 27h3v1h-3zM32 27h1v1h-1zM0 28h1v1h-1zM2 28h3v1h-3zM6 28h1v1h-1zM9 28h1v1h-1zM12 28h2v1h-2zM16 28h13v1h-13zM30 28h1v1h-1zM32 28h1v1h-1zM0 29h1v1h-1zM2 29h3v1h-3zM6 29h1v1h-1zM8 29h2v1h-2zM11 29h1v1h-1zM13 29h3v1h-3zM18 29h1v1h-1zM20 29h4v1h-4zM27 29h1v1h-1zM30 29h3v1h-3zM0 30h1v1h-1zM2 30h3v1h-3zM6 30h1v1h-1zM8 30h1v1h-1zM11 30h5v1h-5zM17 30h2v1h-2zM22 30h1v1h-1zM26 30h2v1h-2zM29 30h2v1h-2zM0 31h1v1h-1zM6 31h1v1h-1zM8 31h1v1h-1zM10 31h1v1h-1zM12 31h2v1h-2zM17 31h1v1h-1zM19 31h2v1h-2zM22 31h7v1h-7zM32 31h1v1h-1zM0 32h7v1h-7zM9 32h1v1h-1zM11 32h1v1h-1zM13 32h2v1h-2zM16 32h2v1h-2zM19 32h1v1h-1zM21 32h1v1h-1zM23 32h1v1h-1zM28 32h1v1h-1zM30 32h1v1h-1z"/>
+
+    <!-- Standlinie -->
+    <path d="M770 352H1240" stroke="#145189" stroke-width="3" stroke-linecap="round"/>
+
+    <!-- Verbindungen vom Werkzeugkasten zu den Programmen -->
+    <g fill="none" stroke="#1272AC" stroke-width="3">
+      <path d="M836 206V262M904 206V262M972 206V262M870 124V262M938 124V262"/>
+    </g>
+    <!-- Programme -->
+    <g fill="none" stroke="#fff" stroke-width="3.6" stroke-linecap="round" stroke-linejoin="round">
+      <g transform="translate(870 98)"><rect x="-27" y="-27" width="54" height="54" rx="9" fill="#2B2B2B" stroke="none"/><path d="M-13-9l9 9-9 9M2 10h12"/></g>
+      <g transform="translate(938 98)"><rect x="-27" y="-27" width="54" height="54" rx="9" fill="#944261" stroke="none"/><path d="M-8-9l-9 9 9 9M8-9l9 9-9 9M3-12l-6 24"/></g>
+      <g transform="translate(836 180)"><rect x="-27" y="-27" width="54" height="54" rx="9" fill="#145189" stroke="none"/><path d="M0-7V1M-12 7V1h24v6"/><g fill="#fff" stroke="none"><rect x="-7" y="-17" width="14" height="11" rx="2"/><rect x="-19" y="6" width="14" height="11" rx="2"/><rect x="5" y="6" width="14" height="11" rx="2"/></g></g>
+      <g transform="translate(904 180)"><rect x="-27" y="-27" width="54" height="54" rx="9" fill="#FAE561" stroke="none"/><path d="M0-16l14 8V8L0 16-14 8V-8zM-14-8L0 0 14-8M0 0v16" stroke="#145189" stroke-width="3.2"/></g>
+      <g transform="translate(972 180)"><rect x="-27" y="-27" width="54" height="54" rx="9" fill="#1272AC" stroke="none"/><path d="M-11-16H4l8 8V16h-23zM-5-2H6M-5 6H6" stroke-width="3.2"/></g>
+    </g>
+
+    <!-- Werkzeugkasten -->
+    <path d="M808 262l10-30h172l10 30z" fill="#6d2d46"/>
+    <path d="M826 256l5-16h146l5 16z" fill="#4d1d30"/>
+    <g stroke="#1272AC" stroke-width="3"><path d="M836 240v24M870 240v24M904 240v24M938 240v24M972 240v24" stroke="#BBDFF7"/></g>
+    <rect x="798" y="260" width="212" height="92" rx="5" fill="#944261"/>
+    <rect x="798" y="260" width="212" height="15" rx="5" fill="#B64F76"/>
+    <rect x="828" y="268" width="20" height="21" rx="3" fill="#EBF1F2"/><rect x="960" y="268" width="20" height="21" rx="3" fill="#EBF1F2"/>
+    <!-- Schraubenschlüssel als Zeichen -->
+    <g transform="translate(904 316) rotate(45)" fill="#fff"><rect x="-4.500" y="-14" width="9" height="30" rx="2"/><path d="M-12-30v12q0 8 12 8t12-8v-12l-7 4v7h-10v-7z"/><circle cy="18" r="9"/><circle cy="18" r="3.800" fill="#944261"/></g>
+
+    <!-- Tux am Laptop -->
+    <g transform="translate(1136 0)">
+      <path d="M0 118c27 0 42 19 42 46c0 25 34 50 40 110c4 46-14 78-34 78H-48c-20 0-38-32-34-78c6-60 40-85 40-110c0-27 15-46 42-46z" fill="#1d1f23"/>
+      <path d="M0 206c30 0 54 34 54 80c0 36-14 62-54 62s-54-26-54-62c0-46 24-80 54-80z" fill="#fff"/>
+      <!-- Gesicht -->
+      <ellipse cx="-13" cy="160" rx="10" ry="13" fill="#fff"/><ellipse cx="13" cy="160" rx="10" ry="13" fill="#fff"/>
+      <circle cx="-13" cy="163" r="5" fill="#1d1f23"/><circle cx="13" cy="163" r="5" fill="#1d1f23"/>
+      <path d="M-24 155q11-11 22 0v-11h-22zM24 155q-11-11-22 0v-11h22z" fill="#1d1f23"/>
+      <path d="M-21 180q21-16 42 0q-6 14-21 17q-15-3-21-17z" fill="#f2b632"/>
+      <path d="M-19 181q19 8 38 0" fill="none" stroke="#9a6a0c" stroke-width="2.200" stroke-linecap="round"/>
+      <!-- Füße -->
+      <path d="M-58 352h-30q-12-3-8-14q10-20 30-19q18 2 24 33z" fill="#f2b632"/><path d="M58 352h30q12-3 8-14q-10-20-30-19q-18 2-24 33z" fill="#f2b632"/>
+      <!-- Laptop -->
+      <path d="M-54 272h108q6 0 6 6l4 66H-64l4-66q0-6 6-6z" fill="#145189"/>
+      <path d="M-72 343H72v4q0 5-6 5H-66q-6 0-6-5z" fill="#0f3f6c"/>
+      <path d="M-11 298l10 10-10 10M4 319h11" fill="none" stroke="#FAE561" stroke-width="4" stroke-linecap="round" stroke-linejoin="round"/>
+      <!-- Flügel -->
+      <path d="M-66 226c-22 24-36 62-24 88c8 14 26 14 34 4c-12-22-10-54 0-76z" fill="#1d1f23"/><path d="M66 226c22 24 36 62 24 88c-8 14-26 14-34 4c12-22 10-54 0-76z" fill="#1d1f23"/>
+      <!-- Doktorhut -->
+      <path d="M-33 112v22q33 13 66 0v-22z" fill="#0f3f6c"/>
+      <path d="M0 84l64 22-64 22-64-22z" fill="#145189"/>
+      <path d="M0 106l50 8v24" fill="none" stroke="#FAE561" stroke-width="3" stroke-linejoin="round"/>
+      <path d="M46 137h8l3 17h-14z" fill="#FAE561" stroke="#c9b234" stroke-width="1"/>
+    </g>
+  </g>
+</svg>
